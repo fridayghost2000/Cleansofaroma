@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  <!-- Minimalist Sofa + Sparkle Emblem -->
+  <g transform="translate(8, 12)">
+    <rect x="0" y="0" width="56" height="56" rx="16" fill="#001837"/>
+    <!-- Sofa silhouette -->
+    <path d="M13 30C13 26.6863 15.6863 24 19 24H37C40.3137 24 43 26.6863 43 30V37H13V30Z" fill="#ffffff" fill-opacity="0.95"/>
+    <path d="M10 31C10 29.3431 11.3431 28 13 28C14.6569 28 16 29.3431 16 31V40H10V31Z" fill="#fba311"/>
+    <path d="M40 31C40 29.3431 41.3431 28 43 28C44.6569 28 46 29.3431 46 31V40H40V31Z" fill="#fba311"/>
+    <rect x="12" y="37" width="32" height="5" rx="2" fill="#fba311"/>
+    <rect x="14" y="42" width="3" height="4" rx="1" fill="#ffffff"/>
+    <rect x="39" y="42" width="3" height="4" rx="1" fill="#ffffff"/>
+    <!-- Sparkle -->
+    <path d="M28 9L29.6 13.4L34 15L29.6 16.6L28 21L26.4 16.6L22 15L26.4 13.4L28 9Z" fill="#fba311"/>
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="78" y="39" font-family="Quicksand, sans-serif" font-weight="800" font-size="27" fill="#001837" letter-spacing="-0.5">Clean Sofà</text>
+  <text x="79" y="61" font-family="Quicksand, sans-serif" font-weight="700" font-size="14" fill="#fba311" letter-spacing="3.5">ROMA • UPHOLSTERY CARE</text>
+</svg>
